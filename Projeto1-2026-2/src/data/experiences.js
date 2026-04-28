@@ -1,0 +1,56 @@
+export const experiences = [
+  {
+    id: 1,
+    title: "Almoço com pratos típicos",
+    category: "Gastronomia",
+    price: 89.99,
+    vacancies: 12,
+    image: "/website01.png", // This is where the crop is, I should probably use the individual images if available
+    description: "Explore os sabores autênticos da Madeira com um almoço tradicional preparado por chefs locais.",
+  },
+  {
+    id: 2,
+    title: "Praia do Garajau",
+    category: "Natureza",
+    price: 24.99,
+    vacancies: 50,
+    image: "/website07.png", 
+    description: "Desfrute de águas cristalinas e vistas deslumbrantes numa das praias mais icónicas da ilha.",
+  },
+  {
+    id: 3,
+    title: "Trilho Pico do Areeiro",
+    category: "Natureza",
+    price: 79.99,
+    vacancies: 5,
+    image: "/website01.png",
+    description: "Uma caminhada inesquecível acima das nuvens entre os picos mais altos da Madeira.",
+  },
+  {
+    id: 4,
+    title: "Viagem de catamarã",
+    category: "Natureza",
+    price: 49.99,
+    vacancies: 25,
+    image: "/website01.png",
+    description: "Observação de golfinhos e baleias num passeio relaxante pelo Oceano Atlântico.",
+  },
+  {
+    id: 5,
+    title: "Visita a Santana",
+    category: "Cultura",
+    price: 129.99,
+    vacancies: 8,
+    image: "/website01.png",
+    description: "Conheça as famosas casas típicas de colmo e a rica história da zona norte.",
+  },
+  {
+    id: 6,
+    title: "Volta à Ilha",
+    category: "Cultura",
+    price: 69.99,
+    vacancies: 20,
+    image: "/website01.png",
+    description: "Um tour completo pelos pontos mais emblemáticos, do Curral das Freiras à Ponta do Pargo.",
+  }
+];
